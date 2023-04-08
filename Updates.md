@@ -1,17 +1,27 @@
 # Change log
 Here you can read latests and archived updates
-## Update v0.1.2
-Coming Soon..
+## Update v0.2
+We've added quite a few new changes as well as rebuilding some mechanics
+* Major Changes:
+  * We added **/recipes** command, all custom recipes are available there - The command is available to all players and has no permissions.
+  * We added recipe for **Totem of Undying**.
+  * We have changed the mechanics of receiving damage from darkness. From now on, at **light level 7 to 8** there is a warning, from **light level 6** the player will receive damage changed from **1 damage** to **1.5 damage**
+  * We fixed the bug with interactions, from now on everything works.
+  * We fixed the bug with crafting, from now on everything works
+* Side Changes:
+  * We are thinking about further work on the texture pack
+
 ## Update v0.1.1
 We have changed a bit the operation of some things
 * Major Changes:
-  * We added the **/recipes** command, it is only available to operators. Aliases: **/craftings**, **/recipes**, **/recipe**, **/crafts**.
+  * We added the **/recipes** command, it is only available to operators. Aliases: **/craftings**, **/recipe**, **/crafts**.
   * We have fixed the problem of receiving damage through darkness, from now on holding the torch in the off hand has been fixed.
   * Receiving health with the **Ripped Heart** item has been temporarily disabled with this due to a bug in the code.
   * We have changed the color of Crystal and Infused Crystal items for visual reasons*.
   * We are working on improving the /recipes command.  
 * Side Changes:
   * *We are thinking about add custom texture pack to server.
+
 ## Update v0.1
 The package has been released, with basic features. 
 * Major Changes:
