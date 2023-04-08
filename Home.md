@@ -8,7 +8,7 @@ In the pack, all gameplay mechanics are directly coded in a self-made plugin. Ex
 * Additional vanilla item recipes.
 * Custom items and recipes.
 
-You can read more [here](https://github.com/BoyBACKS/SuperHardCoreSMP/wiki/Home)
+You can read more [here](https://github.com/BoyBACKS/SuperHardCoreSMP/wiki/Mechanics)
 ## Installation
 Use the command `git clone https://github.com/BoyBACKS/SuperHardCoreSMP` to install the package. 
 
