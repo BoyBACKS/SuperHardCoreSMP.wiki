@@ -15,3 +15,6 @@ Use the command `git clone https://github.com/BoyBACKS/SuperHardCoreSMP` to inst
 By default, two files `start.bat` and `start.sh` are added. You should enable the correct file depending on the system the server is on. The default amount of memory allocated under server startup is 4GB (4096M). You can change it depending on your needs. For example, `java -Xms8192M -Xmx8192M -XX:+UseG1GC` to assign 8GB to the server. 
 
 The settings of the files inside the pack have been optimized, the pack works smoothly on Raspberry Pi 4.
+
+## Texture Pack
+Coming soon...
