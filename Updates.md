@@ -10,6 +10,7 @@ We've added quite a few new changes as well as rebuilding some mechanics
   * We fixed the bug with crafting, from now on everything works
 * Side Changes:
   * We are thinking about further work on the texture pack
+  * We have changed the time penalty after death from **5 minutes** to **30 minutes**.
 
 ## Update v0.1.1
 We have changed a bit the operation of some things
