@@ -1,5 +1,11 @@
 # Change log
 Here you can read latests and archived updates
+## Update v0.2.1
+We've fixed a few annoying bugs
+* Side Changes:
+  * We have fixed the problem that occurs when non-operator players use the command **/recipes** - From now on, everything works properly
+  * We have removed the instant removal of the [Darkness](https://minecraft.fandom.com/wiki/Darkness) effect when coming out of darkness for cosmetic reasons
+
 ## Update v0.2
 We've added quite a few new changes as well as rebuilding some mechanics
 * Major Changes:
