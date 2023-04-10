@@ -15,10 +15,12 @@ Some enemies have been boosted or changed to make the gameplay more interesting 
   * Warden:
     * Health: Changed from default ~~500HP~~ to **750HP**
     * Drops: Warden has **30%** of dropping **[Ripped Heart](https://github.com/BoyBACKS/SuperHardCoreSMP/wiki/Craftings)**
+    * Spawn limit: Only one Warden can spawn in a area of **75 blocks** from player
   * Ender Dragon:
     * Health: Changed from default ~~200HP~~ to **1500HP**
   * Wither:
     * Health: Changed from default ~~300HP~~ to **600HP**
+    * Spawn limit: Only one Wither can spawn in a area of **75 blocks** from player
 
 ## Custom Recipes
 To make the gameplay more interesting we have added a few items that can be crafted, in the list you will find the default items that are in the game as well as specially customized items. More about crafting you can read **[here](https://github.com/BoyBACKS/SuperHardCoreSMP/wiki/Craftings)**
