@@ -10,7 +10,7 @@ When a player reaches a certain level of light depending, he gets a warning or d
 If a player dies, one point of health is removed (The default is 20 points of health - One heart equals 2 points of health). When the health is 0, the player will be banned for **30 minutes**. After the time, he will be unbanned and will receive **10 health**. The player can increase his maximum health to **30 points** using the item **[Ripped Heart](https://github.com/BoyBACKS/SuperHardCoreSMP/wiki/Craftings)**.
 
 ## Changed enemies
-Some enemies have been boosted or changed to make the gameplay more interesting and challenging (Changes acording to version 0.2.2)
+Some enemies have been boosted or changed to make the gameplay more interesting and challenging (Changes acording to version 0.1)
 * Mob list:
   * Warden:
     * Health: Changed from default ~~500HP~~ to **750HP**
@@ -24,7 +24,7 @@ Some enemies have been boosted or changed to make the gameplay more interesting 
 To make the gameplay more interesting we have added a few items that can be crafted, in the list you will find the default items that are in the game as well as specially customized items. More about crafting you can read **[here](https://github.com/BoyBACKS/SuperHardCoreSMP/wiki/Craftings)**
 
 ## Blocked items
-Some items have been blocked from being crafted, this is a planned play to keep the game from being too simple. We have some interesting ideas on how to implement the blocked items in a different way. Despite the blocking, these items are still available to find in various structures. Here's a list of blocked items: (Changes acording to version 0.2.2)
+Some items have been blocked from being crafted, this is a planned play to keep the game from being too simple. We have some interesting ideas on how to implement the blocked items in a different way. Despite the blocking, these items are still available to find in various structures. Here's a list of blocked items: (Changes acording to version 0.1)
 * Golden Apple
 * Diamond Helmet
 * Diamond Chestplate
