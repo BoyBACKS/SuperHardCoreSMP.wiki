@@ -30,10 +30,14 @@ Some items have been blocked from being crafted, this is a planned play to keep 
 * Diamond Chestplate
 * Diamond Leggings
 * Diamond Boots
-* Netherite
-* Netherite
-* Netherite
-* Netherite
-* Netherite
-* Netherite
-* Netherite
+* Netherite Helmet
+* Netherite Chestplate
+* Netherite Leggings
+* Netherite Boots
+* Netherite Axe
+* Netherite Pickaxe
+* Netherite Shovel
+* Netherite Sword
+* Netherite Hoe
+* Netherite Ingot
+* Netherite Scrap
