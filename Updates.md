@@ -1,6 +1,7 @@
 # Change log
 Here you can read latests and archived updates
-## Update v0.2.2 (Extra patch 1)
+## Update v0.2.2
+(Extra patch 1)
 * Major Changes:
   * We have added new recipes for new items **Heart**, **Soul Vial**, **Empty Soul Vial**, **Sacrifice Dagger**, **Diamond Nugget**. You can read more using **/recipes** command or click [here](https://github.com/BoyBACKS/SuperHardCoreSMP/wiki/Craftings#custom-items)
   * We added new 2 drops from entites **Wild Soul**, **Heart Chunk**. You can read more [here](https://github.com/BoyBACKS/SuperHardCoreSMP/wiki/Mechanics#changed-enemies)
