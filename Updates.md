@@ -5,6 +5,7 @@ Here you can read latests and archived updates
   * We have added new recipes for new items **Heart**, **Soul Vial**, **Empty Soul Vial**, **Sacrifice Dagger**, **Diamond Nugget**. You can read more using **/recipes** command or click [here](https://github.com/BoyBACKS/SuperHardCoreSMP/wiki/Craftings#custom-items)
   * We added new 2 drops from entites **Wild Soul**, **Heart Chunk**. You can read more [here](https://github.com/BoyBACKS/SuperHardCoreSMP/wiki/Mechanics#changed-enemies)
 * Side Changes:
+  * We added texture pack to server
   * We spotted a few errors with Charlie's revenge mechanic, in next update this error will be fixed.
   * We think about add new type of enemy. The enemy will create problems and disturbances during different activity.
 
