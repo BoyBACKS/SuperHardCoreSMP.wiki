@@ -10,11 +10,15 @@ When a player reaches a certain level of light depending, he gets a warning or d
 If a player dies, one point of health is removed (The default is 20 points of health - One heart equals 2 points of health). When the health is 0, the player will be banned for **30 minutes**. After the time, he will be unbanned and will receive **10 health**. The player can increase his maximum health to **30 points** using the item **[Ripped Heart](https://github.com/BoyBACKS/SuperHardCoreSMP/wiki/Craftings)**.
 
 ## Changed enemies
-Some enemies have been boosted or changed to make the gameplay more interesting and challenging (Changes acording to version 0.1)
+Some enemies have been boosted or changed to make the gameplay more interesting and challenging (Changes acording to version 0.2.2)
 * Mob list:
+  * Every mobs:
+    * Drops: 
+       - Every type of enemy has **1.0%** chances of dropping **Heart Chunk** that can be used for craft [Heart](https://github.com/BoyBACKS/SuperHardCoreSMP/wiki/Craftings#heart).
+       - Every type of enemy has **2.0%** chances of dropping **Wild Soul** that can be used for craft [Soul Vial](https://github.com/BoyBACKS/SuperHardCoreSMP/wiki/Craftings#soul-vial). In order to obtain this item, the player must __KILL__ an opponent using [Sacrifice Dagger](https://github.com/BoyBACKS/SuperHardCoreSMP/wiki/Craftings#sacrifice-dagger).
   * Warden:
     * Health: Changed from default ~~500HP~~ to **750HP**
-    * Drops: Warden has **30%** of dropping **[Ripped Heart](https://github.com/BoyBACKS/SuperHardCoreSMP/wiki/Craftings)**
+    * Drops: Warden has **30%** of dropping **[Ripped Heart](https://github.com/BoyBACKS/SuperHardCoreSMP/wiki/Craftings#ripped-heart)**
     * Spawn limit: Only one Warden can spawn in a area of **75 blocks** from player
   * Ender Dragon:
     * Health: Changed from default ~~200HP~~ to **1500HP**
