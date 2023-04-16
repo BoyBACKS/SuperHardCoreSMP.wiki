@@ -17,4 +17,14 @@ By default, two files `start.bat` and `start.sh` are added. You should enable th
 The settings of the files inside the pack have been optimized, the pack works smoothly on Raspberry Pi 4.
 
 ## Texture Pack
-Coming soon...
+The server has a special texture pack that makes the gameplay more interesting by changing the look of custom items. Server automatically downloads it at the time of joining the server. In case of any problems, make sure that this option is enabled at the time of entering the server address: 
+
+![](https://imgur.com/68UjShN.png)
+
+As if the above option is not helpful the pack can be downloaded manually [here](https://download.mc-packs.net/pack/8b0bcdf66ad957e2315f63da07501e266509caf9.zip) (v0.2.2).
+
+**How to install texture pack?**
+1. Download texture pack using upper link
+2. Search in your pc **%appdata%**
+3. Open folder called **.minecraft**
+4. Donwloaded file drag to folder called **resourcepacks**
