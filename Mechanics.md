@@ -10,8 +10,15 @@ When a player reaches a certain level of light depending, he gets a warning or d
 If a player dies, one point of health is removed (The default is 20 points of health - One heart equals 2 points of health). When the health is 0, the player will be banned for **30 minutes**. After the time, he will be unbanned and will receive **10 health**. The player can increase his maximum health to **30 points** using the item **[Ripped Heart](https://github.com/BoyBACKS/SuperHardCoreSMP/wiki/Craftings)**.
 
 ## Changed enemies
-Some enemies have been boosted or changed to make the gameplay more interesting and challenging (Changes acording to version 0.2.2)
+Some enemies have been boosted or changed to make the gameplay more interesting and challenging (Changes acording to version 0.2.3)
 * Mob list:
+  * Custom mobs:
+    * Charlie's Minion:
+      - About: Charlie's Minion is a Vex with a name change, spawning at a random moment with a random player. 
+      - Health: Charlie's Minion is **1HP**.
+      - Drops: Charlie's Minion has **40%** of dropping **Wild Soul**.
+      - Damage: Damage dealt is **1HP**.
+      - The enemy is automatically killed after **45 seconds** to avoid summon spam and to protect the server from lag.
   * Every mobs:
     * Drops: 
        - Every type of enemy has **1.0%** chances of dropping **Heart Chunk** that can be used for craft [Heart](https://github.com/BoyBACKS/SuperHardCoreSMP/wiki/Craftings#heart).
@@ -25,7 +32,14 @@ Some enemies have been boosted or changed to make the gameplay more interesting 
   * Wither:
     * Health: Changed from default ~~300HP~~ to **600HP**
     * Spawn limit: Only one Wither can spawn in a area of **75 blocks** from player
-
+  * Witch:
+    * Drops: Dropping Spider Eyes have been disabled
+  * Spider:
+    * Drops: Spider has **5.0%** of dropping Spider Eye
+  * Cave Spider:
+    * Drops: Spider has **5.0%** of dropping Spider Eye
+  * Blaze:
+    * Health: Changed from default ~~20HP~~ to **40HP**
 ## Custom Recipes
 To make the gameplay more interesting we have added a few items that can be crafted, in the list you will find the default items that are in the game as well as specially customized items. More about crafting you can read **[here](https://github.com/BoyBACKS/SuperHardCoreSMP/wiki/Craftings)**
 
