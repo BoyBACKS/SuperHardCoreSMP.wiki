@@ -1,5 +1,15 @@
 # Change log
 Here you can read latests and archived updates
+## Update v0.2.3
+* Major Changes:
+  * We added new enemy, it appears randomly every **3 minutes** with a chance of **7.5%**. You can read more [here](https://github.com/BoyBACKS/SuperHardCoreSMP/wiki/Mechanics#changed-enemies)
+  * We fixed major problem with taking damage by darkness, for now everything works.
+  * We changed a few mobs, by changing drops and health. You can read more [here](https://github.com/BoyBACKS/SuperHardCoreSMP/wiki/Mechanics#changed-enemies)
+  * We changed crafting recipe of a [Sacrifice Dagger](https://github.com/BoyBACKS/SuperHardCoreSMP/wiki/Craftings#sacrifice-dagger)
+  * We have idea to implement Diamond and Netherite items
+* Side Changes:
+  * We changed name color to a [Sacrifice Dagger](https://github.com/BoyBACKS/SuperHardCoreSMP/wiki/Craftings#sacrifice-dagger)
+
 ## Update v0.2.2
 (Extra patch 1)
 * Major Changes:
