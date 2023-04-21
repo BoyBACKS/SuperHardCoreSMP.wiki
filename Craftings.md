@@ -22,7 +22,7 @@ Custom recipes allow you to create powerful items that, along with the course of
 ![](https://i.imgur.com/y421HjC.png)
 
 ### Sacrifice Dagger
-![](https://i.imgur.com/kohx9Vu.png)
+![](https://imgur.com/XOONjPQ.png)
 
 ### Diamond Nugget
 ![](https://i.imgur.com/4U8MNXe.png)
