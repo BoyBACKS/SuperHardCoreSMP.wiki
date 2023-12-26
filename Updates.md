@@ -1,5 +1,13 @@
 # Change log
 Here you can read latests and archived updates
+## Update v0.3.0
+* Major Changes:
+  * We ported the package from version 1.19.x to 1.19.x-1.20.x and updated the plugins.
+  * ~~We encountered a problem in the ViaVersions plugin and there was a limitation to the server entry version to 1.20.4.~~
+  * **(Extra patch)** We managed to fix the problem occurring with the problem in the ViaVersions plugin, for the time being the only way to install the texture pack is by manually downloading it.
+* Side Changes:
+  * We fixed an issue occurring during damage by darkness related to not taking damage when one person on the server is in creative mode.
+
 ## Update v0.2.3
 * Major Changes:
   * We added new enemy, it appears randomly every **3 minutes** with a chance of **7.5%**. You can read more [here](https://github.com/BoyBACKS/SuperHardCoreSMP/wiki/Mechanics#changed-enemies)
