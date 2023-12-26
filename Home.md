@@ -25,6 +25,8 @@ The server has a special texture pack that makes the gameplay more interesting b
 
 As if the above option is not helpful the pack can be downloaded manually [here](https\://www.dropbox.com/scl/fi/hmcwey1sxsi2e8yl1rhk3/SuperHardCoreSMP.zip?rlkey\=ij1zafkuzfkznfybnw4eucj18&dl\=1) (v0.2.2).
 
+**The texture pack requires [Optifine](https://optifine.net/downloads) to work because of the use of [Cit](https://optifine.readthedocs.io/cit.html)!**
+
 ### **How to install texture pack?**
 1. Download texture pack using upper link
 2. Search in your pc **%appdata%**
