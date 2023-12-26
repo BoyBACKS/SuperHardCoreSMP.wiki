@@ -4,7 +4,7 @@ Here you can read latests and archived updates
 * Major Changes:
   * We ported the package from version 1.19.x to 1.19.x-1.20.x and updated the plugins.
   * ~~We encountered a problem in the ViaVersions plugin and there was a limitation to the server entry version to 1.20.4.~~
-  * **(Extra patch)** We managed to fix the problem occurring with the problem in the ViaVersions plugin, for the time being the only way to install the texture pack is by manually downloading it.
+  * **(Extra patch)** We managed to fix the problem occurring with the problem in the ViaVersions plugin.
 * Side Changes:
   * We fixed an issue occurring during damage by darkness related to not taking damage when one person on the server is in creative mode.
 
