@@ -23,7 +23,7 @@ The server has a special texture pack that makes the gameplay more interesting b
 
 ![](https://imgur.com/68UjShN.png)
 
-As if the above option is not helpful the pack can be downloaded manually [here](https\://www.dropbox.com/scl/fi/unmemkko74wvyd9j4tyxf/SuperHardCoreSMP.zip?rlkey\=af8cr2xy05eeqo6qcn8c439or&dl\=1) (v0.2.2).
+As if the above option is not helpful the pack can be downloaded manually [here](https\://www.dropbox.com/scl/fi/hmcwey1sxsi2e8yl1rhk3/SuperHardCoreSMP.zip?rlkey\=ij1zafkuzfkznfybnw4eucj18&dl\=1) (v0.2.2).
 
 ### **How to install texture pack?**
 1. Download texture pack using upper link
