@@ -10,11 +10,13 @@ In the pack, all gameplay mechanics are directly coded in a self-made plugin. Ex
 
 You can read more [here](https://github.com/BoyBACKS/SuperHardCoreSMP/wiki/Mechanics)
 ## Installation
-Use the command `git clone https://github.com/BoyBACKS/SuperHardCoreSMP` to install the package. 
+Use the command `git clone https://github.com/BoyBACKS/SuperHardCoreSMP` to install the package*. 
 
 By default, two files `start.bat` and `start.sh` are added. You should enable the correct file depending on the system the server is on. The default amount of memory allocated under server startup is 4GB (4096M). You can change it depending on your needs. For example, `java -Xms8192M -Xmx8192M -XX:+UseG1GC` to assign 8GB to the server. 
 
 The settings of the files inside the pack have been optimized, the pack works smoothly on Raspberry Pi 4.
+
+*It is recommended to download [git](https://git-scm.com/), for automatic updates of the server package.
 
 ## Texture Pack
 The server has a special texture pack that makes the gameplay more interesting by changing the look of custom items. Server automatically downloads it at the time of joining the server. In case of any problems, make sure that this option is enabled at the time of entering the server address: 
