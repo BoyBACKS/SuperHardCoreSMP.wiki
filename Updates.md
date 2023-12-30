@@ -1,5 +1,11 @@
 # Change log
 Here you can read latests and archived updates
+
+## Update v0.3.1
+* We have added a new mechanic when trying to go to The End, more you can read [here](https://github.com/BoyBACKS/SuperHardCoreSMP/wiki/Mechanics#the-end-portal).
+* We have fixed a problem that occurred when repairing Sacrifice Dagger.
+* We have fixed the problem related to crafting custom items, while there was a problem related to porting a package from an older to a newer version. All custom scrafted items on older versions are no longer.
+
 ## Update v0.3.0
 * Major Changes:
   * We ported the package from version 1.19.x to 1.19.x-1.20.x and updated the plugins.
