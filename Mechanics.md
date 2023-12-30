@@ -43,6 +43,9 @@ Some enemies have been boosted or changed to make the gameplay more interesting 
 ## Custom Recipes
 To make the gameplay more interesting we have added a few items that can be crafted, in the list you will find the default items that are in the game as well as specially customized items. More about crafting you can read **[here](https://github.com/BoyBACKS/SuperHardCoreSMP/wiki/Craftings)**
 
+## The End portal
+To delay the progress of speedrunners, we have added complications regarding getting into The End dimension. Each random user has a 5% chance to get through the portal. If unsuccessful, the portal is destroyed in a single [End Portal Frame](https://minecraft.fandom.com/wiki/End_Portal_Frame) there is a 25% chance of keeping the [Eye of Ender](https://minecraft.fandom.com/wiki/Eye_of_Ender).
+
 ## Blocked items
 Some items have been blocked from being crafted, this is a planned play to keep the game from being too simple. We have some interesting ideas on how to implement the blocked items in a different way. Despite the blocking, these items are still available to find in various structures. Here's a list of blocked items: (Changes acording to version 0.1)
 * Golden Apple
