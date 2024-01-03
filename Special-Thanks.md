@@ -5,7 +5,9 @@ attempt to complete the SuperHardcoreSMP server pack, thank you for your commitm
 
 ## Latest beta testers
 
-- "Wortix_69"
+- "szomx1222"
+- "not_krzysix1222_"
+- "Wiartara1100"
 
 ## Version <0.2.3
 
